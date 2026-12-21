@@ -443,7 +443,7 @@ abstract class BaseGeminiActivity : AppCompatActivity() {
         val defaultUa = WebSettings.getDefaultUserAgent(this)
         return defaultUa
             .replace("; wv", "")
-            .replace(Regex("Version/\d+\.\d+\s*"), "")
+            .replace(Regex("Version/\\d+\\.\\d+\\s*"), "")
     }
 
     private fun setupBackNavigation() {
