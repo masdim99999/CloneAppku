@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+
+    <application
+        android:name=".GeminiSpaceApp"
+        android:allowBackup="false"
+        android:icon="@drawable/ic_app_logo"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GeminiSpace"
+        android:usesCleartextTraffic="false">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 8 Isolated Multi-Process WebView Containers -->
+        <activity
+            android:name=".ui.Slot1Activity"
+            android:exported="false"
+            android:process=":slot1"
+            android:taskAffinity="com.geminispace.cloner.slot1"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|uiMode" />
+
+        <activity
+            android:name=".ui.Slot2Activity"
+            android:exported="false"
+            android:process=":slot2"
+            android:taskAffinity="com.geminispace.cloner.slot2"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|uiMode" />
+
+        <activity
+            android:name=".ui.Slot3Activity"
+            android:exported="false"
+            android:process=":slot3"
+            android:taskAffinity="com.geminispace.cloner.slot3"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|uiMode" />
+
+        <activity
+            android:name=".ui.Slot4Activity"
+            android:exported="false"
+            android:process=":slot4"
+            android:taskAffinity="com.geminispace.cloner.slot4"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|uiMode" />
+
+        <activity
+            android:name=".ui.Slot5Activity"
+            android:exported="false"
+            android:process=":slot5"
+            android:taskAffinity="com.geminispace.cloner.slot5"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|uiMode" />
+
+        <activity
+            android:name=".ui.Slot6Activity"
+            android:exported="false"
+            android:process=":slot6"
+            android:taskAffinity="com.geminispace.cloner.slot6"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|uiMode" />
+
+        <activity
+            android:name=".ui.Slot7Activity"
+            android:exported="false"
+            android:process=":slot7"
+            android:taskAffinity="com.geminispace.cloner.slot7"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|uiMode" />
+
+        <activity
+            android:name=".ui.Slot8Activity"
+            android:exported="false"
+            android:process=":slot8"
+            android:taskAffinity="com.geminispace.cloner.slot8"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|uiMode" />
+
+    </application>
+</manifest>

@@ -1,0 +1,2 @@
+-keep class com.geminispace.cloner.ui.Slot*Activity { *; }
+-keep class com.geminispace.cloner.data.** { *; }
